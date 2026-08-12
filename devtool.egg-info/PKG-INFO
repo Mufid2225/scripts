@@ -1,0 +1,58 @@
+Metadata-Version: 2.4
+Name: devtool
+Version: 0.1.0
+Summary: Personal developer CLI toolbox
+License: MIT
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+Requires-Dist: typer>=0.9
+Requires-Dist: rich>=13.0
+Requires-Dist: dnspython>=2.4
+
+# devtool
+
+Personal developer CLI toolbox — grows from real friction you encounter.
+
+## Install
+
+```bash
+pip install -e .
+```
+
+## Usage
+
+```bash
+devtool --help
+```
+
+### Project
+
+```bash
+devtool project info <path>
+devtool project tree <path> [--depth 4]
+```
+
+### Network
+
+```bash
+devtool network port <host> <port>
+devtool network dns <domain>
+devtool network http <url>
+```
+
+### Git
+
+```bash
+devtool git summary [path]
+```
+
+## Run Tests
+
+```bash
+python -m pytest tests/ -v
+```
+
+## Requirements
+
+- Python 3.10+
+- typer, rich, dnspython (auto-installed)
