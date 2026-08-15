@@ -59,6 +59,15 @@ devtool web links <url> [--internal|--external]
 devtool web metadata <url>
 ```
 
+### Agents
+
+```bash
+devtool agents opencode
+devtool agents claude
+devtool agents oc-info <profile>    # study, dev, review, agent
+devtool agents cc-info <provider>    # free, agent, fable, evolink
+```
+
 ## Run Tests
 
 ```bash
